@@ -1,0 +1,23 @@
+{
+  "name": "lab6-truffle-dapp",
+  "version": "1.0.0",
+  "description": "Lab 6 - Truffle Suite et DApp complete",
+  "main": "truffle-config.js",
+  "scripts": {
+    "compile": "truffle compile",
+    "test": "truffle test",
+    "migrate": "truffle migrate",
+    "migrate:reset": "truffle migrate --reset",
+    "serve": "npx http-server src -p 3000 -o"
+  },
+  "dependencies": {
+    "@truffle/contract": "^4.6.31",
+    "web3": "^4.5.0"
+  },
+  "devDependencies": {
+    "truffle": "^5.11.5",
+    "http-server": "^14.1.1"
+  },
+  "keywords": ["truffle", "ethereum", "dapp", "solidity", "utbm"],
+  "license": "MIT"
+}

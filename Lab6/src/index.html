@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Adoption DApp - Lab 6</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🐾 Pet Adoption DApp</h1>
+        <p>Lab 6 - DApp complete avec Truffle et MetaMask</p>
+        <div id="account-info">
+            <span id="account">Non connecte</span>
+            <span id="network"></span>
+        </div>
+    </header>
+
+    <main>
+        <section id="connection">
+            <h2>Connexion</h2>
+            <button id="connect-btn" onclick="App.connect()">Connecter MetaMask</button>
+            <p class="hint">Assurez-vous que MetaMask est installe et que vous etes sur le reseau Ganache Local</p>
+        </section>
+
+        <section id="pets-section" style="display: none;">
+            <h2>Animaux disponibles a l'adoption</h2>
+            <div id="pets-grid" class="pets-grid">
+                <!-- Les animaux seront injectes ici par JS -->
+            </div>
+        </section>
+
+        <section id="my-pets-section" style="display: none;">
+            <h2>Mes animaux adoptes</h2>
+            <div id="my-pets" class="pets-grid">
+                <!-- Mes animaux seront injectes ici -->
+            </div>
+        </section>
+
+        <section id="contract-info">
+            <h2>Informations du contrat</h2>
+            <p><strong>Adresse:</strong> <span id="contract-address">-</span></p>
+            <p><strong>Adoptants:</strong> <span id="adopters-count">-</span></p>
+            <button onclick="App.refreshData()">Rafraichir</button>
+        </section>
+
+        <section id="logs">
+            <h2>Evenements</h2>
+            <div id="events-log"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Lab 6 - Truffle Suite & DApps | Blockchain & DApps Ethereum</p>
+    </footer>
+
+    <!-- Web3.js -->
+    <script src="https://cdn.jsdelivr.net/npm/web3@4.5.0/dist/web3.min.js"></script>
+    <!-- Truffle Contract -->
+    <script src="./contracts/Adoption.json" id="contract-source"></script>
+    <!-- App JS -->
+    <script src="app.js"></script>
+</body>
+</html>

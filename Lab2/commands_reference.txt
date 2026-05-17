@@ -1,0 +1,62 @@
+LAB 2 - ETHEREUM GETH : Commandes de reference
+===============================================
+
+=== CONSOLE JAVASCRIPT ===
+
+// Verifier les pairs connectes
+net.peerCount
+admin.peers
+
+// Voir son adresse
+eth.accounts[0]
+
+// Verifier le solde (en Wei)
+eth.getBalance(eth.accounts[0])
+
+// Convertir en Ether
+web3.fromWei(eth.getBalance(eth.accounts[0]), "ether")
+
+// Envoyer 1 Ether
+eth.sendTransaction({
+    from: eth.accounts[0],
+    to: 'ADRESSE_DESTINATAIRE',
+    value: web3.toWei(1, "ether")
+})
+
+// Voir les transactions en attente
+eth.pendingTransactions
+
+// Miner un bloc (si necessaire)
+miner.start()
+miner.stop()
+
+=== COMMANDES CLI ===
+
+# Creer un compte
+geth --datadir node1 account new
+
+# Initialiser la blockchain
+geth init --datadir node1 genesis.json
+
+# Démarrer un noeud
+geth --datadir node1 --port 30307 --bootnodes ENODE_URL --networkid 1234567890 --unlock ADDRESS --password node1/password.txt --http --http.port 8545
+
+# Attacher la console
+geth attach node1/geth.ipc
+
+# OU via HTTP
+geth attach http://127.0.0.1:8545
+
+=== CONVERSIONS ===
+
+1 Ether = 1,000,000,000,000,000,000 Wei (10^18)
+1 Ether = 1,000,000,000 Gwei (10^9)
+
+web3.toWei(1, "ether")       → 1000000000000000000
+web3.fromWei(1000, "ether")  → "0.000000000000001"
+
+=== ADRESSES IMPORTANTES ===
+
+Node 1: 0x...
+Node 2: 0x...
+Bootnode enode: enode://...

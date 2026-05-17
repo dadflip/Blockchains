@@ -1,0 +1,18 @@
+=============== Apr 27, 2026 (CEST) ===============
+20:41:42.356639 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+20:41:42.369667 db@open opening
+20:41:42.384405 version@stat F·[] S·0B[] Sc·[]
+20:41:42.391996 db@janitor F·2 G·0
+20:41:42.391996 db@open done T·22.3295ms
+20:59:47.232752 db@close closing
+20:59:47.233877 db@close done T·1.1246ms
+=============== Apr 27, 2026 (CEST) ===============
+21:00:53.884285 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+21:00:53.885175 version@stat F·[] S·0B[] Sc·[]
+21:00:53.885175 db@open opening
+21:00:53.885175 journal@recovery F·1
+21:00:53.889025 journal@recovery recovering @1
+21:00:54.016660 memdb@flush created L0@2 N·28303 S·748KiB "loc..seq,v100":"version,v1"
+21:00:54.020892 version@stat F·[1] S·748KiB[748KiB] Sc·[0.25]
+21:00:54.034090 db@janitor F·3 G·0
+21:00:54.034090 db@open done T·148.9159ms

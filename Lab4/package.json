@@ -1,0 +1,12 @@
+{
+  "name": "lab4-interaction-web3",
+  "version": "1.0.0",
+  "description": "Lab 4 - Interaction avec Smart Contract via Web3.js",
+  "main": "interact.js",
+  "scripts": {
+    "start": "node interact.js"
+  },
+  "dependencies": {
+    "web3": "^4.5.0"
+  }
+}

@@ -1,0 +1,640 @@
+2026-04-27 17:45:43 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2026-04-27 17:45:43 MultiChain version build 2.3.3, Community Edition, protocol 20013 (May 10 2023)
+2026-04-27 17:45:43 Using walletdbversion=3
+2026-04-27 17:45:43 Default data directory C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain
+2026-04-27 17:45:43 Using data directory C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain
+2026-04-27 17:45:43 Using config file C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain\myChain.conf
+2026-04-27 17:45:43 Using at most 125 connections (2048 file descriptors available)
+2026-04-27 17:45:43 Using 4 threads for script verification
+2026-04-27 17:45:43 Using wallet wallet.dat
+2026-04-27 17:45:43 init message: Verifying wallet...
+2026-04-27 17:45:43 Wallet file doesn't exist. New file will be created with version 3.
+2026-04-27 17:45:43 HTTP: creating work queue of depth 16
+2026-04-27 17:45:43 HTTP: starting 4 worker threads
+2026-04-27 17:45:44 init message: Initializing multichain...
+2026-04-27 17:45:44 nFileVersion = 0
+2026-04-27 17:45:44 Keys: 0 plaintext, 0 encrypted, 0 w/ metadata, 0 total
+2026-04-27 17:45:44 mchn: Default key is not found - creating new... 
+2026-04-27 17:45:44 keypool added key 1, size=1
+2026-04-27 17:45:44 keypool added key 2, size=2
+2026-04-27 17:45:44 mchn: Checking seed address 192.168.0.11:6493
+2026-04-27 17:45:44 mchn: Seed address resolved: 192.168.0.11:6493
+2026-04-27 17:45:44 mchn: Parameter set is not complete - starting paramset discovery thread...
+2026-04-27 17:45:44 init message: Loading addresses...
+2026-04-27 17:45:44 Loaded 0 addresses from peers.dat  0ms
+2026-04-27 17:45:44 AddLocal([fe80::4c31:5eb7:745b:a655]:7730,1)
+2026-04-27 17:45:44 Discover: PC-Davide - fe80::4c31:5eb7:745b:a655
+2026-04-27 17:45:44 AddLocal(192.168.0.11:7730,1)
+2026-04-27 17:45:44 Discover: PC-Davide - 192.168.0.11
+2026-04-27 17:45:44 dnsseed thread start
+2026-04-27 17:45:44 Loading addresses from DNS seeds (could take a while)
+2026-04-27 17:45:44 omsghand thread start
+2026-04-27 17:45:44 opencon thread start
+2026-04-27 17:45:44 msghand thread start
+2026-04-27 17:45:44 net thread start
+2026-04-27 17:45:44 gmsghand thread start
+2026-04-27 17:45:44 dmsghand thread start
+2026-04-27 17:45:44 tmsghand thread start
+2026-04-27 17:45:44 0 addresses found from DNS seeds
+2026-04-27 17:45:44 dnsseed thread exit
+2026-04-27 17:45:44 dumpaddr thread start
+2026-04-27 17:45:44 Seed node is set, trying to connect to 192.168.0.11:6493...
+2026-04-27 17:45:44 addcon thread start
+2026-04-27 17:45:44 mchn: Connection from 1dn7bFyyTihsNjyjAXSzAUpHxtiJeSmiG received on peer=1 in verack
+2026-04-27 17:45:44 mchn: Successfully stored parameter set received from 192.168.0.11:6493
+2026-04-27 17:45:44 disconnecting peer=1
+2026-04-27 17:45:44 net thread interrupt
+2026-04-27 17:45:44 dumpaddr thread stop
+2026-04-27 17:45:44 opencon thread interrupt
+2026-04-27 17:45:44 addcon thread interrupt
+2026-04-27 17:45:44 msghand thread interrupt
+2026-04-27 17:45:44 gmsghand thread interrupt
+2026-04-27 17:45:44 dmsghand thread interrupt
+2026-04-27 17:45:44 tmsghand thread interrupt
+2026-04-27 17:45:44 omsghand thread interrupt
+2026-04-27 17:45:44 mchn: Exited from paramset discovery thread
+2026-04-27 17:45:44 mchn: Minimal blockchain parameter set is created, default address: 1AWSuXN5ReQzG6jKeNowxsmG9EVSpWQpRrzyFU
+2026-04-27 17:45:44 Shutdown: In progress...
+2026-04-27 17:45:44 StopNode()
+2026-04-27 17:45:44 Node stopped
+2026-04-27 17:45:44 Shutdown: done
+2026-04-27 18:08:08 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2026-04-27 18:08:08 MultiChain version build 2.3.3, Community Edition, protocol 20013 (May 10 2023)
+2026-04-27 18:08:08 Using walletdbversion=3
+2026-04-27 18:08:08 Default data directory C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain
+2026-04-27 18:08:08 Using data directory C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain
+2026-04-27 18:08:08 Using config file C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain\myChain.conf
+2026-04-27 18:08:08 Using at most 125 connections (2048 file descriptors available)
+2026-04-27 18:08:08 Using 4 threads for script verification
+2026-04-27 18:08:08 Using wallet wallet.dat
+2026-04-27 18:08:08 init message: Verifying wallet...
+2026-04-27 18:08:08 Wallet file exists. WalletDBVersion: 3.
+2026-04-27 18:08:08 HTTP: creating work queue of depth 16
+2026-04-27 18:08:08 HTTP: starting 4 worker threads
+2026-04-27 18:08:08 init message: Initializing multichain...
+2026-04-27 18:08:08 nFileVersion = 100000
+2026-04-27 18:08:08 Keys: 2 plaintext, 0 encrypted, 2 w/ metadata, 2 total
+2026-04-27 18:08:08 mchn: Checking seed address 192.168.0.11:6493
+2026-04-27 18:08:08 mchn: Seed address resolved: 192.168.0.11:6493
+2026-04-27 18:08:08 mchn: Parameter set is not complete - starting paramset discovery thread...
+2026-04-27 18:08:08 init message: Loading addresses...
+2026-04-27 18:08:08 Loaded 1 addresses from peers.dat  2ms
+2026-04-27 18:08:08 AddLocal([fe80::4c31:5eb7:745b:a655]:7730,1)
+2026-04-27 18:08:08 Discover: PC-Davide - fe80::4c31:5eb7:745b:a655
+2026-04-27 18:08:08 AddLocal(192.168.0.11:7730,1)
+2026-04-27 18:08:08 Discover: PC-Davide - 192.168.0.11
+2026-04-27 18:08:08 dnsseed thread start
+2026-04-27 18:08:08 msghand thread start
+2026-04-27 18:08:08 addcon thread start
+2026-04-27 18:08:08 opencon thread start
+2026-04-27 18:08:08 Seed node is set, trying to connect to 192.168.0.11:6493...
+2026-04-27 18:08:08 gmsghand thread start
+2026-04-27 18:08:08 dmsghand thread start
+2026-04-27 18:08:08 tmsghand thread start
+2026-04-27 18:08:08 omsghand thread start
+2026-04-27 18:08:08 dumpaddr thread start
+2026-04-27 18:08:08 net thread start
+2026-04-27 18:08:08 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=1 in verack
+2026-04-27 18:08:08 mchn: Cannot find address having connect permission, trying default key
+2026-04-27 18:08:08 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=1 in verack
+2026-04-27 18:08:08 mchn: Successfully stored parameter set received from 192.168.0.11:6493
+2026-04-27 18:08:08 disconnecting peer=1
+2026-04-27 18:08:08 dnsseed thread interrupt
+2026-04-27 18:08:08 addcon thread interrupt
+2026-04-27 18:08:08 net thread interrupt
+2026-04-27 18:08:08 opencon thread interrupt
+2026-04-27 18:08:08 dumpaddr thread stop
+2026-04-27 18:08:08 msghand thread interrupt
+2026-04-27 18:08:08 gmsghand thread interrupt
+2026-04-27 18:08:08 dmsghand thread interrupt
+2026-04-27 18:08:08 tmsghand thread interrupt
+2026-04-27 18:08:08 omsghand thread interrupt
+2026-04-27 18:08:08 mchn: Exited from paramset discovery thread
+2026-04-27 18:08:08 mchn: Minimal blockchain parameter set is created, default address: 1AWSuXN5ReQzG6jKeNowxsmG9EVSpWQpRrzyFU
+2026-04-27 18:08:08 Shutdown: In progress...
+2026-04-27 18:08:08 StopNode()
+2026-04-27 18:08:08 Node stopped
+2026-04-27 18:08:08 Shutdown: done
+2026-04-27 18:10:52 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2026-04-27 18:10:52 MultiChain version build 2.3.3, Community Edition, protocol 20013 (May 10 2023)
+2026-04-27 18:10:52 Using walletdbversion=3
+2026-04-27 18:10:52 Default data directory C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain
+2026-04-27 18:10:52 Using data directory C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain
+2026-04-27 18:10:52 Using config file C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain\myChain.conf
+2026-04-27 18:10:52 Using at most 125 connections (2048 file descriptors available)
+2026-04-27 18:10:52 Using 4 threads for script verification
+2026-04-27 18:10:52 Using wallet wallet.dat
+2026-04-27 18:10:52 init message: Verifying wallet...
+2026-04-27 18:10:52 Wallet file exists. WalletDBVersion: 3.
+2026-04-27 18:10:52 HTTP: creating work queue of depth 16
+2026-04-27 18:10:52 HTTP: starting 4 worker threads
+2026-04-27 18:10:52 init message: Initializing multichain...
+2026-04-27 18:10:52 nFileVersion = 100000
+2026-04-27 18:10:52 Keys: 2 plaintext, 0 encrypted, 2 w/ metadata, 2 total
+2026-04-27 18:10:52 mchn: Checking seed address 192.168.0.11:6493
+2026-04-27 18:10:52 mchn: Seed address resolved: 192.168.0.11:6493
+2026-04-27 18:10:52 mchn: Parameter set is not complete - starting paramset discovery thread...
+2026-04-27 18:10:52 init message: Loading addresses...
+2026-04-27 18:10:52 Loaded 1 addresses from peers.dat  0ms
+2026-04-27 18:10:52 AddLocal([fe80::4c31:5eb7:745b:a655]:7730,1)
+2026-04-27 18:10:52 Discover: PC-Davide - fe80::4c31:5eb7:745b:a655
+2026-04-27 18:10:52 AddLocal(192.168.0.11:7730,1)
+2026-04-27 18:10:52 Discover: PC-Davide - 192.168.0.11
+2026-04-27 18:10:52 dnsseed thread start
+2026-04-27 18:10:52 net thread start
+2026-04-27 18:10:52 addcon thread start
+2026-04-27 18:10:52 opencon thread start
+2026-04-27 18:10:52 Seed node is set, trying to connect to 192.168.0.11:6493...
+2026-04-27 18:10:52 msghand thread start
+2026-04-27 18:10:52 gmsghand thread start
+2026-04-27 18:10:52 tmsghand thread start
+2026-04-27 18:10:52 dmsghand thread start
+2026-04-27 18:10:52 dumpaddr thread start
+2026-04-27 18:10:52 omsghand thread start
+2026-04-27 18:10:52 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=1 in verack
+2026-04-27 18:10:52 mchn: Cannot find address having connect permission, trying default key
+2026-04-27 18:10:52 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=1 in verack
+2026-04-27 18:10:52 mchn: Successfully stored parameter set received from 192.168.0.11:6493
+2026-04-27 18:10:52 disconnecting peer=1
+2026-04-27 18:10:52 dnsseed thread interrupt
+2026-04-27 18:10:52 net thread interrupt
+2026-04-27 18:10:52 addcon thread interrupt
+2026-04-27 18:10:52 dumpaddr thread stop
+2026-04-27 18:10:52 opencon thread interrupt
+2026-04-27 18:10:52 msghand thread interrupt
+2026-04-27 18:10:52 gmsghand thread interrupt
+2026-04-27 18:10:52 dmsghand thread interrupt
+2026-04-27 18:10:52 omsghand thread interrupt
+2026-04-27 18:10:52 tmsghand thread interrupt
+2026-04-27 18:10:52 mchn: Exited from paramset discovery thread
+2026-04-27 18:10:52 mchn: Parameter set is valid - initializing blockchain parameters...
+2026-04-27 18:10:52 Wallet mode: 00100103
+2026-04-27 18:10:52 Node paused state is set to 00000000
+2026-04-27 18:10:52 Bound to [::]:7730
+2026-04-27 18:10:52 Bound to 0.0.0.0:7730
+2026-04-27 18:10:53 Filter initialization completed
+2026-04-27 18:10:53 Setting banned transaction list:    0 transactions
+2026-04-27 18:10:53 init message: Loading block index...
+2026-04-27 18:10:53 Opening LevelDB in C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain\blocks\index
+2026-04-27 18:10:53 Opened LevelDB successfully
+2026-04-27 18:10:53 Opening LevelDB in C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain\chainstate
+2026-04-27 18:10:53 Opened LevelDB successfully
+2026-04-27 18:10:53 nFileVersion = 100000
+2026-04-27 18:10:53 Keys: 2 plaintext, 0 encrypted, 2 w/ metadata, 2 total
+2026-04-27 18:10:53 LoadBlockIndexDB: last block file = 0
+2026-04-27 18:10:53 LoadBlockIndexDB: last block file info: CBlockFileInfo(blocks=0, size=0, heights=0...0, time=1970-01-01...1970-01-01)
+2026-04-27 18:10:53 Checking all blk files are present...
+2026-04-27 18:10:53 LoadBlockIndexDB(): transaction index disabled
+2026-04-27 18:10:53 Initializing databases...
+2026-04-27 18:10:53 Pre-allocating up to position 0x1000000 in blk00000.dat
+2026-04-27 18:10:53 New stream. TxID: 47d06503a16c84797ca3ccf432f1c5053daa4b26b6f08cc6ad4aef33c61a9e13, StreamRef: 0-81-40467, Name: root
+2026-04-27 18:10:53 UpdateTip:            new best=00c9fe67820a98e838a99260e66940cd6bbc263a4d9d83648a28ef5dee43fef4  height=0  log2_work=8  tx=1  date=2026-04-27 17:23:20 progress=1.000000  cache=0
+2026-04-27 18:10:53 init message: Verifying blocks...
+2026-04-27 18:10:53  block index             106ms
+2026-04-27 18:10:53 MultiChain protocol version: 20013
+2026-04-27 18:10:53 init message: Loading wallet...
+2026-04-27 18:10:53 nFileVersion = 100000
+2026-04-27 18:10:53 Keys: 2 plaintext, 0 encrypted, 2 w/ metadata, 2 total
+2026-04-27 18:10:53  wallet                    5ms
+2026-04-27 18:10:53 mapBlockIndex.size() = 1
+2026-04-27 18:10:53 nBestHeight = 0
+2026-04-27 18:10:53 setKeyPool.size() = 1
+2026-04-27 18:10:53 oldWallet.size() = 0
+2026-04-27 18:10:53 mapWallet.size() = 1
+2026-04-27 18:10:53 mapAddressBook.size() = 1
+2026-04-27 18:10:53 init message: Loading addresses...
+2026-04-27 18:10:53 Loaded 1 addresses from peers.dat  1ms
+2026-04-27 18:10:53 AddLocal([fe80::4c31:5eb7:745b:a655]:7730,1)
+2026-04-27 18:10:53 Discover: PC-Davide - fe80::4c31:5eb7:745b:a655
+2026-04-27 18:10:53 AddLocal(192.168.0.11:7730,1)
+2026-04-27 18:10:53 Discover: PC-Davide - 192.168.0.11
+2026-04-27 18:10:53 dnsseed thread start
+2026-04-27 18:10:53 net thread start
+2026-04-27 18:10:53 addcon thread start
+2026-04-27 18:10:53 init message: Reaccepting unconfirmed wallet transactions...
+2026-04-27 18:10:53 opencon thread start
+2026-04-27 18:10:53 msghand thread start
+2026-04-27 18:10:53 gmsghand thread start
+2026-04-27 18:10:53 dmsghand thread start
+2026-04-27 18:10:53 tmsghand thread start
+2026-04-27 18:10:53 omsghand thread start
+2026-04-27 18:10:53 dumpaddr thread start
+2026-04-27 18:10:53 MultiChainMiner started
+2026-04-27 18:10:53 init message: Done loading
+2026-04-27 18:10:53 Seed node is set, trying to connect to 192.168.0.11:6493...
+2026-04-27 18:10:53 mchn: Sending minimal parameter set to 192.168.0.11:56468
+2026-04-27 18:10:53 mchn: Cannot find address having connect permission, trying default key
+2026-04-27 18:10:53 receive version message: /MultiChain:0.2.0.13/: version 70002, blocks=66, us=192.168.0.11:7730, peer=2
+2026-04-27 18:10:53 Added time data, samples 2, offset +0 (+0 minutes)
+2026-04-27 18:10:53 Node started
+2026-04-27 18:10:53 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=2 in verack
+2026-04-27 18:10:53 mchn: Cannot find address having connect permission, trying default key
+2026-04-27 18:10:53 mchn: Sending minimal parameter set to 192.168.0.11:6493
+2026-04-27 18:10:53 mchn: Cannot find address having connect permission, trying default key
+2026-04-27 18:10:53 receive version message: /MultiChain:0.2.0.13/: version 70002, blocks=66, us=192.168.0.11:56481, peer=3
+2026-04-27 18:10:53 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=2 in verackack (192.168.0.11:56468), Inbound, connection id: 17780
+2026-04-27 18:10:53 mchn: Parameter set from peer=2 verified
+2026-04-27 18:10:53 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=3 in verack
+2026-04-27 18:10:53 mchn: Cannot find address having connect permission, trying default key
+2026-04-27 18:10:53 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=3 in verackack (192.168.0.11:6493), Outbound, connection id: 56401
+2026-04-27 18:10:53 mchn: Parameter set from peer=3 verified
+2026-04-27 18:10:53 mchn: mempool request from node 3 on block 0 - start pushing txs
+2026-04-27 18:10:53 mchn: pushed 0 inv records to queue
+2026-04-27 18:10:53 mchn: Duplicate connection to 192.168.0.11:6493, disconnecting peer 3
+2026-04-27 18:10:53 disconnecting peer=3
+2026-04-27 18:10:53 mchn: mempool request from node 2 on block 0 - start pushing txs
+2026-04-27 18:10:53 mchn: pushed 0 inv records to queue
+2026-04-27 18:10:54 Pre-allocating up to position 0x100000 in rev00000.dat
+2026-04-27 18:10:54 UpdateTip:            new best=00bc94c3fe83483bf1b188800fb991b53bd8c3f10a44c9e296eb7cdd871bac54  height=1  log2_work=9  tx=2  date=2026-04-27 17:23:21 progress=1.000000  cache=0
+2026-04-27 18:10:54 UpdateTip:            new best=006ee28bee10d9e7d2a8ee98deb366b4fcd737dab391e3f8873882db0ee7d358  height=2  log2_work=9.5849625  tx=3  date=2026-04-27 17:23:22 progress=1.000000  cache=0
+2026-04-27 18:10:54 UpdateTip:            new best=003eb3e4c36fc0833df9fe3be37467eb7057a30a82c6985ca27673c08bfa2b76  height=3  log2_work=10  tx=4  date=2026-04-27 17:23:28 progress=1.000000  cache=0
+2026-04-27 18:10:54 UpdateTip:            new best=005c6df15819d7a442c0af4ec5e03f710c40aae122141d12bca7ea2b3ee80f38  height=4  log2_work=10.321928  tx=5  date=2026-04-27 17:23:46 progress=1.000000  cache=0
+2026-04-27 18:10:54 UpdateTip:            new best=00f82009e7b622d4046efd3edc9868ec0b2c533a3f46bf0fc2ba2253113207ab  height=5  log2_work=10.584963  tx=6  date=2026-04-27 17:23:57 progress=1.000000  cache=0
+2026-04-27 18:10:54 UpdateTip:            new best=005f578e3e58574032503515d73a7183c6765ebcd88c777117c69351f231e4c0  height=6  log2_work=10.807355  tx=7  date=2026-04-27 17:24:17 progress=1.000000  cache=0
+2026-04-27 18:10:54 UpdateTip:            new best=001414841378a010463e84fbf321c1021382c3f2d83fa1b6d77ac50b35f0f2cc  height=7  log2_work=11  tx=8  date=2026-04-27 17:24:34 progress=1.000000  cache=0
+2026-04-27 18:10:54 UpdateTip:            new best=001d415e53f216db9757023514683c70e24f9ea49174772aa0ef64f045726342  height=8  log2_work=11.169925  tx=9  date=2026-04-27 17:24:49 progress=1.000000  cache=0
+2026-04-27 18:10:54 UpdateTip:            new best=0049835e41a6b6eca4091290c63d6995fab90ebb089fc6d7fe946863bf6703f9  height=9  log2_work=11.321928  tx=10  date=2026-04-27 17:25:03 progress=1.000000  cache=0
+2026-04-27 18:10:54 UpdateTip:            new best=00da7c645a036cf41a2c6965e5f2495b08d13d84a6f487ae98e85afdc10cca98  height=10  log2_work=11.459432  tx=11  date=2026-04-27 17:25:24 progress=1.000000  cache=0
+2026-04-27 18:10:54 UpdateTip:            new best=00e7c7b0445f5b75ce4cf532e5050378e850248e48ea22c2e2789a4b58d49dc5  height=11  log2_work=11.584963  tx=13  date=2026-04-27 17:25:38 progress=1.000000  cache=0
+2026-04-27 18:10:54 UpdateTip:            new best=00367de6d79f00774c61245febede262f408621b1bfe6e2db6fb8925d28735bc  height=12  log2_work=11.70044  tx=14  date=2026-04-27 17:25:48 progress=1.000000  cache=0
+2026-04-27 18:10:54 UpdateTip:            new best=008cd1a8a43df1dee9463d4f5e546c271f6ea24415f19456b9350e3c77a98a94  height=13  log2_work=11.807355  tx=15  date=2026-04-27 17:26:10 progress=1.000000  cache=0
+2026-04-27 18:10:55 UpdateTip:            new best=00053413333974ace4849b7a8c2e8988fdca2b1f3033c8a191ce8450cf0525a0  height=14  log2_work=11.906891  tx=16  date=2026-04-27 17:26:23 progress=1.000000  cache=0
+2026-04-27 18:10:55 UpdateTip:            new best=00f568ed95ed3ec3a4a67d19b8d05c587e7aca2b62e5ad33e32ab05c060ae47f  height=15  log2_work=12  tx=17  date=2026-04-27 17:26:34 progress=1.000000  cache=0
+2026-04-27 18:10:55 UpdateTip:            new best=003fdddb4f8578a7810bfc765d3861b8796a665ee6bdc1168279339774970f06  height=16  log2_work=12.087463  tx=18  date=2026-04-27 17:26:47 progress=1.000000  cache=0
+2026-04-27 18:10:55 UpdateTip:            new best=0071abb807cf947b1b1ef9408f556ce8e81390dbe5a79ad205db08c1a3f6233c  height=17  log2_work=12.169925  tx=19  date=2026-04-27 17:26:58 progress=1.000000  cache=0
+2026-04-27 18:10:55 UpdateTip:            new best=002663e59564099b8ce1a3ba53721785c38d6f32f84068fe51e94ee0fe67ac3f  height=18  log2_work=12.247928  tx=20  date=2026-04-27 17:27:14 progress=1.000000  cache=0
+2026-04-27 18:10:55 UpdateTip:            new best=009eefaa6ba02fb2df76c53d18474fb08d1a894871722efd86b120813c2b922a  height=19  log2_work=12.321928  tx=21  date=2026-04-27 17:27:33 progress=1.000000  cache=0
+2026-04-27 18:10:55 UpdateTip:            new best=003abc27d55bfb5ebc75219e043434576883fbfb0f499202a2040412df81187e  height=20  log2_work=12.392317  tx=22  date=2026-04-27 17:27:45 progress=1.000000  cache=0
+2026-04-27 18:10:55 UpdateTip:            new best=0033b264f48159d1bd80e5442e99e2bdcff8e9907d65980846fced3922971a6c  height=21  log2_work=12.459432  tx=23  date=2026-04-27 17:27:59 progress=1.000000  cache=0
+2026-04-27 18:10:55 UpdateTip:            new best=00443aee3d6af4cb79d6aaf9495072d8904e9a598d54235a8ae5a522d5232f86  height=22  log2_work=12.523562  tx=24  date=2026-04-27 17:28:27 progress=1.000000  cache=0
+2026-04-27 18:10:55 UpdateTip:            new best=00e6e9c1e3bba6fe67213cf419b36a7109af8ad9dcc25f1175a2819dbe99b3bf  height=23  log2_work=12.584963  tx=25  date=2026-04-27 17:28:33 progress=1.000000  cache=0
+2026-04-27 18:10:55 UpdateTip:            new best=00cc6cd4ff30f54d8a2d7ca2115426dd6045f549fe967298acd4d30e6e904a7d  height=24  log2_work=12.643856  tx=26  date=2026-04-27 17:28:43 progress=1.000000  cache=0
+2026-04-27 18:10:55 UpdateTip:            new best=003b8ddc243aed0e1990085e53eece2a9b239588710fbd01d3d9b9978e128bb0  height=25  log2_work=12.70044  tx=27  date=2026-04-27 17:28:57 progress=1.000000  cache=0
+2026-04-27 18:10:56 UpdateTip:            new best=00242cfb0b4a655933ea320ba903003793d7263dfa96b2fdd9e6342f71f17864  height=26  log2_work=12.754888  tx=28  date=2026-04-27 17:29:10 progress=1.000000  cache=0
+2026-04-27 18:10:56 UpdateTip:            new best=0002491e122e567f2e7565ed0f8f81bd78f1b6e142eb81e4ffd0f085e98b5a5c  height=27  log2_work=12.807355  tx=29  date=2026-04-27 17:29:29 progress=1.000000  cache=0
+2026-04-27 18:10:56 UpdateTip:            new best=00e22943990b55ce02979ed97b280ef040775e9e9731aa7fb247563989f67123  height=28  log2_work=12.857981  tx=30  date=2026-04-27 17:29:46 progress=1.000000  cache=0
+2026-04-27 18:10:56 UpdateTip:            new best=006ae68d89adb6ad566bb6470c8178a4ab202d7cc66e549d1110d01e6b55efef  height=29  log2_work=12.906891  tx=31  date=2026-04-27 17:30:02 progress=1.000000  cache=0
+2026-04-27 18:10:56 UpdateTip:            new best=0004b1d82aa28ef8823297ea70c07c3b6aa305714e4671e42a7a858e1cd066cf  height=30  log2_work=12.954196  tx=32  date=2026-04-27 17:30:18 progress=1.000000  cache=0
+2026-04-27 18:10:56 UpdateTip:            new best=00577e07d77ce9f0f3caf8b2ec8669f74ac45f0e5fbd9fb157213dcad6ee6985  height=31  log2_work=13  tx=33  date=2026-04-27 17:30:33 progress=1.000000  cache=0
+2026-04-27 18:10:56 UpdateTip:            new best=00bd078ab1a26f90a437d6e4686305e1b7a6e9bf5aaab08eefe2dfc1fbe0e1c7  height=32  log2_work=13.044394  tx=34  date=2026-04-27 17:30:42 progress=1.000000  cache=0
+2026-04-27 18:10:56 UpdateTip:            new best=004d62e90a8b48fe2c3ef57412b78e7deba85f9ecabafbdf10669c78a5e76bed  height=33  log2_work=13.087463  tx=35  date=2026-04-27 17:31:03 progress=1.000000  cache=0
+2026-04-27 18:10:56 UpdateTip:            new best=0015a84c6ce34c6d0b4f0f581927db1153e06c3bd14fd448af7eed22d02735e4  height=34  log2_work=13.129283  tx=36  date=2026-04-27 17:31:16 progress=1.000000  cache=0
+2026-04-27 18:10:56 UpdateTip:            new best=00bc6d1d16c32142c11d335d02910e5b44b5eb6027ad8871cd2de9c3401c8023  height=35  log2_work=13.169925  tx=37  date=2026-04-27 17:31:28 progress=1.000000  cache=0
+2026-04-27 18:10:56 UpdateTip:            new best=002063235c848242b1ddadecffac8f78dc64d01517f0bfe8a9bc9859602b1d70  height=36  log2_work=13.209453  tx=38  date=2026-04-27 17:31:38 progress=1.000000  cache=0
+2026-04-27 18:10:57 UpdateTip:            new best=008e9f6c215db09cc6beebbfc86056124970aa8fc6b6d3d102e3ed9a55b1131a  height=37  log2_work=13.247928  tx=39  date=2026-04-27 17:32:02 progress=1.000000  cache=0
+2026-04-27 18:10:57 UpdateTip:            new best=003a6bfb2e6fd2c403028552f86610d7f308745b55717bb09c3625aa56029014  height=38  log2_work=13.285402  tx=40  date=2026-04-27 17:32:20 progress=1.000000  cache=0
+2026-04-27 18:10:57 UpdateTip:            new best=00bbfff4dbd0fd89fe716a566471a536e3632f3aa6e837c5dd98286bd5f3b540  height=39  log2_work=13.321928  tx=41  date=2026-04-27 17:32:36 progress=1.000000  cache=0
+2026-04-27 18:10:57 UpdateTip:            new best=00a5d7f201966fd92eebb22efe5380184d3a1cbc2f469387890f476ed5409011  height=40  log2_work=13.357552  tx=42  date=2026-04-27 17:32:47 progress=1.000000  cache=0
+2026-04-27 18:10:57 UpdateTip:            new best=00876cc9ac6cfcf67fc9932565e66d30dc88f5f577622013661b230eab806e8d  height=41  log2_work=13.392317  tx=43  date=2026-04-27 17:32:58 progress=1.000000  cache=0
+2026-04-27 18:10:57 UpdateTip:            new best=00638d3c56fb131bf6fe1bb74e1ae400ee1d1268a8da9caa269f86d803658c87  height=42  log2_work=13.426265  tx=44  date=2026-04-27 17:33:22 progress=1.000000  cache=0
+2026-04-27 18:10:57 UpdateTip:            new best=002c73270bfe0de1b03ae8446d4ab7fb9004623886216ccc64d106a6b2b4c7d7  height=43  log2_work=13.459432  tx=45  date=2026-04-27 17:33:36 progress=1.000000  cache=0
+2026-04-27 18:10:57 UpdateTip:            new best=007ff11fdd31826d6787146face682aae8ea7c1994108c9fbb6a12c50e25de90  height=44  log2_work=13.491853  tx=46  date=2026-04-27 17:33:54 progress=1.000000  cache=0
+2026-04-27 18:10:57 UpdateTip:            new best=00b8b0915323e1b0abfc2c7295960b3fe3540b653dff79b5d79ae95c7e9c4135  height=45  log2_work=13.523562  tx=47  date=2026-04-27 17:34:09 progress=1.000000  cache=0
+2026-04-27 18:10:57 UpdateTip:            new best=00cad317098fdb1a0aeca0ef1fb2a0e30d2e4122d9765e99588e9a629f986751  height=46  log2_work=13.554589  tx=48  date=2026-04-27 17:34:19 progress=1.000000  cache=0
+2026-04-27 18:10:57 UpdateTip:            new best=00b6967a9959f79159997af8564f8f53a204d79798e312c46c370fa6b7efed47  height=47  log2_work=13.584963  tx=49  date=2026-04-27 17:34:28 progress=1.000000  cache=0
+2026-04-27 18:10:57 UpdateTip:            new best=0026bb8be65d3c1bd218e2f5eb650b294904491fa417b4a40d0757ba6d539270  height=48  log2_work=13.61471  tx=50  date=2026-04-27 17:34:49 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=0059c93ac30d9c5f37962f426f12685e2ca425078e6c5144cb52786d0fd0c21d  height=49  log2_work=13.643856  tx=51  date=2026-04-27 17:35:01 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=0012053b89e4bcb7723d257e7a7499a193db6152745d7e6aaafca5e2c60bd863  height=50  log2_work=13.672425  tx=52  date=2026-04-27 17:35:25 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=003619941d51650f386e0cc86b7aa535dd969f18b9c098e9462221adb9d90415  height=51  log2_work=13.70044  tx=53  date=2026-04-27 17:35:31 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=0029c7e4116b414b86c466f29da2dfd798bfc7675eaee2dd83e4bc072a45d800  height=52  log2_work=13.72792  tx=54  date=2026-04-27 17:35:54 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=001935ea9a21e90047a8f84b71c9b4ce5e0167c88fe4caccb569c886646ca3df  height=53  log2_work=13.754888  tx=55  date=2026-04-27 17:36:11 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=00a3bc1548ab5c82ae4902faa7235416ba2e8a42c24f0c048af33f51ebb30a7a  height=54  log2_work=13.78136  tx=56  date=2026-04-27 17:36:29 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=009deec93964f588ecc410ae8de30add9601c69e5b8430cfabe203f08f90d4dd  height=55  log2_work=13.807355  tx=57  date=2026-04-27 17:36:44 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=0078e53a0f7605a81f7dae8cd3f1a453dca59a10671b50fc5b267e19c78d6037  height=56  log2_work=13.83289  tx=58  date=2026-04-27 17:36:55 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=00b53d2a58c9f43313bdc1f0bda4bb5ef74faf7b4e51ab9c93c9bef370a42241  height=57  log2_work=13.857981  tx=59  date=2026-04-27 17:37:06 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=004ba22a0a901fd65e42e1e96f087b09e8f899fabd01dbe3bff1aeeeb163bd87  height=58  log2_work=13.882643  tx=60  date=2026-04-27 17:37:19 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=00730c9416bf4fddda58cd5b4f140a18bfa2dd0d058fcac194501a26cea39235  height=59  log2_work=13.906891  tx=61  date=2026-04-27 17:37:34 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=00fc4d6bf4e50552d2b1db51383540b303ae357f3dd5354c8ef0dc4dd223b53a  height=60  log2_work=13.930737  tx=63  date=2026-04-27 18:10:16 progress=1.000000  cache=0
+2026-04-27 18:10:58 UpdateTip:            new best=00c27a9f946777f664559f5e0ca5fba462e2e781580b7d0730a49dcd13e40d94  height=61  log2_work=13.954196  tx=64  date=2026-04-27 18:10:22 progress=1.000000  cache=0
+2026-04-27 18:10:59 UpdateTip:            new best=007fe9d6edff28ae82aad7b395f189d847ef7430fa935e46a7622ceb1ac2462a  height=62  log2_work=13.97728  tx=65  date=2026-04-27 18:10:24 progress=1.000000  cache=0
+2026-04-27 18:10:59 UpdateTip:            new best=00afbb56bfe770a33dd011b998ad2ebb7375d20d55342ee91e438d0bd55cd6a8  height=63  log2_work=14  tx=67  date=2026-04-27 18:10:34 progress=1.000000  cache=0
+2026-04-27 18:10:59 UpdateTip:            new best=00b280f619693d81aaad82759993b5e307b94f9f65928ea355707fe72ba92436  height=64  log2_work=14.022368  tx=68  date=2026-04-27 18:10:36 progress=1.000000  cache=0
+2026-04-27 18:10:59 UpdateTip:            new best=001c4f87dd43ba6e60048833b0482296fc7a52f5b46e8d922c946df0615bd961  height=65  log2_work=14.044394  tx=69  date=2026-04-27 18:10:37 progress=1.000000  cache=0
+2026-04-27 18:10:59 UpdateTip:            new best=0091c583c2e89715ebf9bc2b381b9ccfa94e49dd2fdb20e6947ce50770e39612  height=66  log2_work=14.066089  tx=70  date=2026-04-27 18:10:51 progress=1.000000  cache=0
+2026-04-27 18:10:59 UpdateTip:            new best=00f697cc0625d96f09b7bbe37d32f9fc5419f485649571b0791f1280506eb9b5  height=67  log2_work=14.087463  tx=71  date=2026-04-27 18:10:56 progress=1.000000  cache=0
+2026-04-27 18:10:59 mchn: Synced with node 2 on block 67 - requesting mempool
+2026-04-27 18:11:01 UpdateTip:            new best=00cfdfc782c3b69687f13fadbeedc63c11ee1c5910a460570f57deedf8d62d60  height=68  log2_work=14.108524  tx=72  date=2026-04-27 18:11:01 progress=1.000000  cache=0
+2026-04-27 18:11:04 Loading addresses from DNS seeds (could take a while)
+2026-04-27 18:11:04 0 addresses found from DNS seeds
+2026-04-27 18:11:04 dnsseed thread exit
+2026-04-27 18:11:07 addcon thread interrupt
+2026-04-27 18:11:07 opencon thread interrupt
+2026-04-27 18:11:07 dumpaddr thread stop
+2026-04-27 18:11:07 gmsghand thread interrupt
+2026-04-27 18:11:07 msghand thread interrupt
+2026-04-27 18:11:07 dmsghand thread interrupt
+2026-04-27 18:11:07 tmsghand thread interrupt
+2026-04-27 18:11:07 omsghand thread interrupt
+2026-04-27 18:11:07 net thread interrupt
+2026-04-27 18:11:07 Shutdown: In progress...
+2026-04-27 18:11:08 MultiChainMiner terminated
+2026-04-27 18:11:08 StopNode()
+2026-04-27 18:11:08 Node stopped
+2026-04-27 18:11:08 Shutdown: done
+2026-04-27 18:14:03 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2026-04-27 18:14:03 MultiChain version build 2.3.3, Community Edition, protocol 20013 (May 10 2023)
+2026-04-27 18:14:03 Using walletdbversion=3
+2026-04-27 18:14:03 Default data directory C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain
+2026-04-27 18:14:03 Using data directory C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain
+2026-04-27 18:14:03 Using config file C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain\myChain.conf
+2026-04-27 18:14:03 Using at most 125 connections (2048 file descriptors available)
+2026-04-27 18:14:03 Using 4 threads for script verification
+2026-04-27 18:14:03 Using wallet wallet.dat
+2026-04-27 18:14:03 init message: Verifying wallet...
+2026-04-27 18:14:03 Wallet file exists. WalletDBVersion: 3.
+2026-04-27 18:14:03 HTTP: creating work queue of depth 16
+2026-04-27 18:14:03 HTTP: starting 4 worker threads
+2026-04-27 18:14:03 init message: Initializing multichain...
+2026-04-27 18:14:03 mchn: Checking seed address 192.168.0.11:6493
+2026-04-27 18:14:03 mchn: Seed address resolved: 192.168.0.11:6493
+2026-04-27 18:14:03 mchn: Parameter set is valid - initializing blockchain parameters...
+2026-04-27 18:14:03 Wallet mode: 00100103
+2026-04-27 18:14:03 nFileVersion = 100000
+2026-04-27 18:14:03 Keys: 2 plaintext, 0 encrypted, 2 w/ metadata, 2 total
+2026-04-27 18:14:03 Node paused state is set to 00000000
+2026-04-27 18:14:03 Bound to [::]:7730
+2026-04-27 18:14:03 Bound to 0.0.0.0:7730
+2026-04-27 18:14:03 Filter initialization completed
+2026-04-27 18:14:03 Setting banned transaction list:    0 transactions
+2026-04-27 18:14:03 init message: Loading block index...
+2026-04-27 18:14:03 Opening LevelDB in C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain\blocks\index
+2026-04-27 18:14:04 Opened LevelDB successfully
+2026-04-27 18:14:04 Opening LevelDB in C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain\chainstate
+2026-04-27 18:14:04 Opened LevelDB successfully
+2026-04-27 18:14:04 nFileVersion = 100000
+2026-04-27 18:14:04 Keys: 2 plaintext, 0 encrypted, 2 w/ metadata, 2 total
+2026-04-27 18:14:04 LoadBlockIndexDB: last block file = 0
+2026-04-27 18:14:04 LoadBlockIndexDB: last block file info: CBlockFileInfo(blocks=69, size=19641, heights=0...68, time=2026-04-27...2026-04-27)
+2026-04-27 18:14:04 Checking all blk files are present...
+2026-04-27 18:14:04 LoadBlockIndexDB(): transaction index enabled
+2026-04-27 18:14:04 LoadBlockIndexDB(): hashBestChain=00cfdfc782c3b69687f13fadbeedc63c11ee1c5910a460570f57deedf8d62d60 height=68 date=2026-04-27 18:11:01 progress=1.000000
+2026-04-27 18:14:04 init message: Verifying blocks...
+2026-04-27 18:14:04 Verifying last 68 blocks at level 3
+2026-04-27 18:14:04 No coin database inconsistencies in last 68 blocks (71 transactions)
+2026-04-27 18:14:04  block index             296ms
+2026-04-27 18:14:04 MultiChain protocol version: 20013
+2026-04-27 18:14:04 init message: Loading wallet...
+2026-04-27 18:14:04 nFileVersion = 100000
+2026-04-27 18:14:04 Keys: 2 plaintext, 0 encrypted, 2 w/ metadata, 2 total
+2026-04-27 18:14:04  wallet                    2ms
+2026-04-27 18:14:04 mapBlockIndex.size() = 69
+2026-04-27 18:14:04 nBestHeight = 68
+2026-04-27 18:14:04 setKeyPool.size() = 1
+2026-04-27 18:14:04 oldWallet.size() = 0
+2026-04-27 18:14:04 mapWallet.size() = 4
+2026-04-27 18:14:04 mapAddressBook.size() = 1
+2026-04-27 18:14:04 init message: Loading addresses...
+2026-04-27 18:14:04 Loaded 2 addresses from peers.dat  2ms
+2026-04-27 18:14:04 AddLocal([fe80::4c31:5eb7:745b:a655]:7730,1)
+2026-04-27 18:14:04 Discover: PC-Davide - fe80::4c31:5eb7:745b:a655
+2026-04-27 18:14:04 AddLocal(192.168.0.11:7730,1)
+2026-04-27 18:14:04 Discover: PC-Davide - 192.168.0.11
+2026-04-27 18:14:04 init message: Reaccepting unconfirmed wallet transactions...
+2026-04-27 18:14:04 init message: Done loading
+2026-04-27 18:14:04 dnsseed thread start
+2026-04-27 18:14:04 net thread start
+2026-04-27 18:14:04 addcon thread start
+2026-04-27 18:14:04 opencon thread start
+2026-04-27 18:14:04 Seed node is set, trying to connect to 192.168.0.11:6493...
+2026-04-27 18:14:04 msghand thread start
+2026-04-27 18:14:04 mchn: Sending minimal parameter set to 192.168.0.11:57992
+2026-04-27 18:14:04 receive version message: /MultiChain:0.2.0.13/: version 70002, blocks=73, us=192.168.0.11:7730, peer=1
+2026-04-27 18:14:04 Added time data, samples 2, offset -1 (+0 minutes)
+2026-04-27 18:14:04 gmsghand thread start
+2026-04-27 18:14:04 dmsghand thread start
+2026-04-27 18:14:04 tmsghand thread start
+2026-04-27 18:14:04 omsghand thread start
+2026-04-27 18:14:04 dumpaddr thread start
+2026-04-27 18:14:04 MultiChainMiner started
+2026-04-27 18:14:04 Node started
+2026-04-27 18:14:04 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=1 in verack
+2026-04-27 18:14:04 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=1 in verackack (192.168.0.11:57992), Inbound, connection id: 54146
+2026-04-27 18:14:04 mchn: Parameter set from peer=1 verified
+2026-04-27 18:14:04 mchn: Sending minimal parameter set to 192.168.0.11:6493
+2026-04-27 18:14:04 receive version message: /MultiChain:0.2.0.13/: version 70002, blocks=73, us=192.168.0.11:58004, peer=2
+2026-04-27 18:14:04 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=2 in verack
+2026-04-27 18:14:04 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=2 in verackack (192.168.0.11:6493), Outbound, connection id: 2102
+2026-04-27 18:14:04 mchn: Parameter set from peer=2 verified
+2026-04-27 18:14:04 disconnecting peer=2
+2026-04-27 18:14:05 mchn: mempool request from node 1 on block 68 - start pushing txs
+2026-04-27 18:14:05 mchn: pushed 0 inv records to queue
+2026-04-27 18:14:05 UpdateTip:            new best=004c8d23500abd0dcfe725b4b793ec00ac313e45f492467bac39ede7987f6791  height=69  log2_work=14.129283  tx=73  date=2026-04-27 18:11:10 progress=1.000000  cache=0
+2026-04-27 18:14:05 UpdateTip:            new best=008321f6a8238e7daa10d3fbf045478a88f064c2516ecbd1ff39cc45d8b349b9  height=70  log2_work=14.149747  tx=74  date=2026-04-27 18:11:21 progress=1.000000  cache=0
+2026-04-27 18:14:05 UpdateTip:            new best=00bcd3694f17b7088d17b54806c1df4fb85094e911457a98099aa01436d00482  height=71  log2_work=14.169925  tx=75  date=2026-04-27 18:11:35 progress=1.000000  cache=0
+2026-04-27 18:14:05 UpdateTip:            new best=00af700a1748256c371b084bdc5d4db55d061983992bc0a2085a79ab0756340c  height=72  log2_work=14.189825  tx=76  date=2026-04-27 18:12:01 progress=1.000000  cache=0
+2026-04-27 18:14:05 UpdateTip:            new best=00085ef8871e95c15f038028ba47300d7ec1e9db119f36decd943145cea7bb7e  height=73  log2_work=14.209453  tx=77  date=2026-04-27 18:12:24 progress=1.000000  cache=0
+2026-04-27 18:14:05 mchn: Synced with node 1 on block 73 - requesting mempool
+2026-04-27 18:14:14 dnsseed thread interrupt
+2026-04-27 18:14:14 opencon thread interrupt
+2026-04-27 18:14:14 addcon thread interrupt
+2026-04-27 18:14:14 dumpaddr thread stop
+2026-04-27 18:14:14 msghand thread interrupt
+2026-04-27 18:14:14 gmsghand thread interrupt
+2026-04-27 18:14:14 dmsghand thread interrupt
+2026-04-27 18:14:14 tmsghand thread interrupt
+2026-04-27 18:14:14 omsghand thread interrupt
+2026-04-27 18:14:14 net thread interrupt
+2026-04-27 18:14:14 Shutdown: In progress...
+2026-04-27 18:14:14 MultiChainMiner terminated
+2026-04-27 18:14:14 StopNode()
+2026-04-27 18:14:14 Node stopped
+2026-04-27 18:14:14 Shutdown: done
+2026-04-27 18:15:12 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2026-04-27 18:15:12 MultiChain version build 2.3.3, Community Edition, protocol 20013 (May 10 2023)
+2026-04-27 18:15:12 Using walletdbversion=3
+2026-04-27 18:15:12 Default data directory C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain
+2026-04-27 18:15:12 Using data directory C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain
+2026-04-27 18:15:12 Using config file C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain\myChain.conf
+2026-04-27 18:15:12 Using at most 125 connections (2048 file descriptors available)
+2026-04-27 18:15:12 Using 4 threads for script verification
+2026-04-27 18:15:12 Using wallet wallet.dat
+2026-04-27 18:15:12 init message: Verifying wallet...
+2026-04-27 18:15:12 Wallet file exists. WalletDBVersion: 3.
+2026-04-27 18:15:12 HTTP: creating work queue of depth 16
+2026-04-27 18:15:12 HTTP: starting 4 worker threads
+2026-04-27 18:15:12 init message: Initializing multichain...
+2026-04-27 18:15:12 mchn: Checking seed address 192.168.0.11:6493
+2026-04-27 18:15:12 mchn: Seed address resolved: 192.168.0.11:6493
+2026-04-27 18:15:12 mchn: Parameter set is valid - initializing blockchain parameters...
+2026-04-27 18:15:12 Wallet mode: 00100103
+2026-04-27 18:15:12 nFileVersion = 100000
+2026-04-27 18:15:12 Keys: 2 plaintext, 0 encrypted, 2 w/ metadata, 2 total
+2026-04-27 18:15:12 Node paused state is set to 00000000
+2026-04-27 18:15:12 Bound to [::]:7730
+2026-04-27 18:15:12 Bound to 0.0.0.0:7730
+2026-04-27 18:15:13 Filter initialization completed
+2026-04-27 18:15:13 Setting banned transaction list:    0 transactions
+2026-04-27 18:15:13 init message: Loading block index...
+2026-04-27 18:15:13 Opening LevelDB in C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain\blocks\index
+2026-04-27 18:15:13 Opened LevelDB successfully
+2026-04-27 18:15:13 Opening LevelDB in C:\Users\david\Documents\Github\Blockchains\Lab1\myChain_node2\myChain\chainstate
+2026-04-27 18:15:13 Opened LevelDB successfully
+2026-04-27 18:15:13 nFileVersion = 100000
+2026-04-27 18:15:13 Keys: 2 plaintext, 0 encrypted, 2 w/ metadata, 2 total
+2026-04-27 18:15:13 LoadBlockIndexDB: last block file = 0
+2026-04-27 18:15:13 LoadBlockIndexDB: last block file info: CBlockFileInfo(blocks=74, size=21008, heights=0...73, time=2026-04-27...2026-04-27)
+2026-04-27 18:15:13 Checking all blk files are present...
+2026-04-27 18:15:13 LoadBlockIndexDB(): transaction index enabled
+2026-04-27 18:15:13 LoadBlockIndexDB(): hashBestChain=00085ef8871e95c15f038028ba47300d7ec1e9db119f36decd943145cea7bb7e height=73 date=2026-04-27 18:12:24 progress=1.000000
+2026-04-27 18:15:13 init message: Verifying blocks...
+2026-04-27 18:15:13 Verifying last 73 blocks at level 3
+2026-04-27 18:15:13 No coin database inconsistencies in last 73 blocks (76 transactions)
+2026-04-27 18:15:13  block index             223ms
+2026-04-27 18:15:13 MultiChain protocol version: 20013
+2026-04-27 18:15:13 init message: Loading wallet...
+2026-04-27 18:15:13 nFileVersion = 100000
+2026-04-27 18:15:13 Keys: 2 plaintext, 0 encrypted, 2 w/ metadata, 2 total
+2026-04-27 18:15:13  wallet                    0ms
+2026-04-27 18:15:13 mapBlockIndex.size() = 74
+2026-04-27 18:15:13 nBestHeight = 73
+2026-04-27 18:15:13 setKeyPool.size() = 1
+2026-04-27 18:15:13 oldWallet.size() = 0
+2026-04-27 18:15:13 mapWallet.size() = 4
+2026-04-27 18:15:13 mapAddressBook.size() = 1
+2026-04-27 18:15:13 init message: Loading addresses...
+2026-04-27 18:15:13 Loaded 2 addresses from peers.dat  2ms
+2026-04-27 18:15:13 AddLocal([fe80::4c31:5eb7:745b:a655]:7730,1)
+2026-04-27 18:15:13 Discover: PC-Davide - fe80::4c31:5eb7:745b:a655
+2026-04-27 18:15:13 AddLocal(192.168.0.11:7730,1)
+2026-04-27 18:15:13 Discover: PC-Davide - 192.168.0.11
+2026-04-27 18:15:13 dnsseed thread start
+2026-04-27 18:15:13 init message: Reaccepting unconfirmed wallet transactions...
+2026-04-27 18:15:13 net thread start
+2026-04-27 18:15:13 addcon thread start
+2026-04-27 18:15:13 opencon thread start
+2026-04-27 18:15:13 msghand thread start
+2026-04-27 18:15:13 gmsghand thread start
+2026-04-27 18:15:13 init message: Done loading
+2026-04-27 18:15:13 dmsghand thread start
+2026-04-27 18:15:13 tmsghand thread start
+2026-04-27 18:15:13 omsghand thread start
+2026-04-27 18:15:13 dumpaddr thread start
+2026-04-27 18:15:13 MultiChainMiner started
+2026-04-27 18:15:13 Seed node is set, trying to connect to 192.168.0.11:6493...
+2026-04-27 18:15:13 Node started
+2026-04-27 18:15:13 mchn: Sending minimal parameter set to 192.168.0.11:6493
+2026-04-27 18:15:13 receive version message: /MultiChain:0.2.0.13/: version 70002, blocks=73, us=192.168.0.11:60144, peer=1
+2026-04-27 18:15:13 Added time data, samples 2, offset +0 (+0 minutes)
+2026-04-27 18:15:13 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=1 in verack
+2026-04-27 18:15:13 mchn: Connection from 1wXSMozqp9vPJgJF6kKramwHCxDpqbnm8rvuJ received on peer=1 in verackack (192.168.0.11:6493), Outbound, connection id: 29412
+2026-04-27 18:15:13 mchn: Parameter set from peer=1 verified
+2026-04-27 18:15:13 mchn: mempool request from node 1 on block 73 - start pushing txs
+2026-04-27 18:15:13 mchn: pushed 0 inv records to queue
+2026-04-27 18:15:13 mchn: Synced with node 1 on block 73 - requesting mempool
+2026-04-27 18:15:13 mchn: Synced with seed node on block 73
+2026-04-27 18:15:24 Loading addresses from DNS seeds (could take a while)
+2026-04-27 18:15:24 0 addresses found from DNS seeds
+2026-04-27 18:15:24 dnsseed thread exit
+2026-04-27 18:16:35 ThreadRPCServer incorrect password attempt from 127.0.0.1:65389
+2026-04-27 18:18:47 UpdateTip:            new best=00a9e7a837375b1479f386bac668d98db2e49ac199cf46d51a71663a53bf4479  height=74  log2_work=14.228819  tx=79  date=2026-04-27 18:18:46 progress=1.000000  cache=0
+2026-04-27 18:18:55 UpdateTip:            new best=006c3f9e5d03348465f7088317711ade09838ea4a2d90f2ee112d8065447d31a  height=75  log2_work=14.247928  tx=80  date=2026-04-27 18:18:54 progress=1.000000  cache=0
+2026-04-27 18:19:03 UpdateTip:            new best=0064814ab39c454cefa5fe08ddb80e8fde12bfa19aa8da8c7d36cd9a79bf0e71  height=76  log2_work=14.266787  tx=81  date=2026-04-27 18:19:02 progress=1.000000  cache=0
+2026-04-27 18:19:18 UpdateTip:            new best=003b5056caaa20fe37ad4dafe9ec59e8c9bb8d5ff7ff81234b7d323028fc19ff  height=77  log2_work=14.285402  tx=82  date=2026-04-27 18:19:17 progress=1.000000  cache=0
+2026-04-27 18:19:29 UpdateTip:            new best=00282529db25e25f1d9a8e5a802fc2701c2277f8c1e135a24c4555ef8cc486d1  height=78  log2_work=14.303781  tx=83  date=2026-04-27 18:19:28 progress=1.000000  cache=0
+2026-04-27 18:19:32 UpdateTip:            new best=007f44e36dc9261b82838689ed3665c32f2c9597b6de62ee25cc90c508445c7e  height=79  log2_work=14.321928  tx=84  date=2026-04-27 18:19:31 progress=1.000000  cache=0
+2026-04-27 18:19:41 UpdateTip:            new best=00bc3c7f5f8d9bc4b2a6fba3934a5d8161bd1d6caa288031d5344fcaa661cc4f  height=80  log2_work=14.33985  tx=85  date=2026-04-27 18:19:40 progress=1.000000  cache=0
+2026-04-27 18:19:48 UpdateTip:            new best=00081fc5f865995559e588383e8da629c29f6e7cdf2140dfa8a6e1f488238e15  height=81  log2_work=14.357552  tx=86  date=2026-04-27 18:19:47 progress=1.000000  cache=0
+2026-04-27 18:19:51 disconnecting peer=1
+2026-04-27 18:19:57 addcon thread interrupt
+2026-04-27 18:19:57 dumpaddr thread stop
+2026-04-27 18:19:57 omsghand thread interrupt
+2026-04-27 18:19:57 gmsghand thread interrupt
+2026-04-27 18:19:57 dmsghand thread interrupt
+2026-04-27 18:19:57 tmsghand thread interrupt
+2026-04-27 18:19:57 msghand thread interrupt
+2026-04-27 18:19:57 net thread interrupt

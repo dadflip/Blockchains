@@ -1,0 +1,9 @@
+2026/04/27-20:14:14.000465 2c40 Recovering log #12
+2026/04/27-20:14:14.000467 2c40 Level-0 table #14: started
+2026/04/27-20:14:14.000472 2c40 Level-0 table #14: 21957 bytes OK
+2026/04/27-20:14:14.000483 2c40 Delete type=0 #12
+2026/04/27-20:14:14.000483 2c40 Delete type=3 #10
+2026/04/27-20:14:14.000485 2ccc Compacting 4@0 + 0@1 files
+2026/04/27-20:14:14.000493 2ccc Generated table #16: 165 keys, 11309 bytes
+2026/04/27-20:14:14.000493 2ccc Compacted 4@0 + 0@1 files => 11309 bytes
+2026/04/27-20:14:14.000493 2ccc compacted to: files[ 0 1 0 0 0 0 0 ]

@@ -1,0 +1,26 @@
+{
+  "config": {
+    "chainId": 1234567890,
+    "homesteadBlock": 0,
+    "eip150Block": 0,
+    "eip155Block": 0,
+    "eip158Block": 0,
+    "byzantiumBlock": 0,
+    "constantinopleBlock": 0,
+    "petersburgBlock": 0,
+    "istanbulBlock": 0,
+    "clique": {
+      "period": 5,
+      "epoch": 30000
+    },
+    "terminalTotalDifficulty": 0,
+    "terminalTotalDifficultyPassed": true
+  },
+  "difficulty": "1",
+  "gasLimit": "0x8000000",
+  "extradata": "0x0000000000000000000000000000000000000000000000000000000000000000VALIDATOR_ADDRESS00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "alloc": {
+    "NODE1_ADDRESS": { "balance": "0x8000000000000000000000000" },
+    "NODE2_ADDRESS": { "balance": "0x2000000000000000000000000" }
+  }
+}

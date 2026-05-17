@@ -1,0 +1,8 @@
+{
+  "name": "lab5-metamask",
+  "version": "1.0.0",
+  "description": "Lab 5 - MetaMask Configuration Guide",
+  "scripts": {
+    "info": "echo Voir README.md pour les instructions MetaMask"
+  }
+}
